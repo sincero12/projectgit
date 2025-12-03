@@ -1,0 +1,74 @@
+.toporange{
+    color: rgb(231, 157, 19);
+    font-size: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+.second{
+  margin-top: 6px;
+  font-size: 25px;
+  text-align: center;
+  font-weight: bold;
+    
+}
+
+.third{
+    margin-top: 4px;
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+    }
+
+    .pricetg{
+        margin-top: 6px;
+        font-size: 14px;
+        text-align: center;
+        
+    }
+    .buybtn{
+        margin-top: 12px;
+        padding: 6px 16px;
+        color: white;
+        background-color: rgb(115, 115, 227);
+        border: none;
+        border-radius: 20px;
+        margin-left: 270px;
+        text-align: center;
+       
+    }
+    .buybtn:hover{
+        background-color: rgb(87, 87, 202);
+        cursor: pointer;}
+      .buybtn:active{
+        opacity: 0.8;
+      }
+
+      
+p{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cat{
+  margin-top: 50px;
+  width: 200px;
+  height: 200px;
+  border-radius: 100px;
+  object-fit: cover;
+  object-position: center;
+}
+.search-bar{
+  width: 250px; 
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+ padding: 10px 15px;
+  margin-top: 30px;
+  font-size: 16px;
+}
+.search-bar:focus{
+  outline: none;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+  color: rgb(4, 4, 60);
+}
